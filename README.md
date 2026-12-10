@@ -5,6 +5,13 @@
 
 一个把**网页公文**、**docx/txt/md** 排成 GB/T 9704—2012 标准版式的桌面工具：单文件 exe，不依赖 Python、不依赖 Office，排版结果直接落成 `.docx`。
 
+## 快速下载（免安装）
+
+- **Windows 版**：到 [Releases](https://github.com/JohnCallen-ai/docformat-gui/releases) 下载 `公文排版助手.exe`（v0.1.0，6,176,768 字节）；
+- 双击即用，无需 Python、无需安装运行库。**打印预览**需本机装有 Word 或 WPS；
+- 完整性校验（可选）：`SHA256 = f5b901c5593e4a3cf6c05d54c2e7fa592ff1415d18eebb30e0f12952d289b80e`；
+- 不想用成品可自行编译，见「四、构建」。
+
 ---
 
 ## 一、和上游是什么关系
