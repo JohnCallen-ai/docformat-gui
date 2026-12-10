@@ -7,10 +7,12 @@
 
 ## 快速下载（免安装）
 
-- **Windows 版**：到 [Releases](https://github.com/JohnCallen-ai/docformat-gui/releases) 下载 `公文排版助手.exe`（v0.1.0，6,176,768 字节）；
-- 双击即用，无需 Python、无需安装运行库。**打印预览**需本机装有 Word 或 WPS；
-- 完整性校验（可选）：`SHA256 = f5b901c5593e4a3cf6c05d54c2e7fa592ff1415d18eebb30e0f12952d289b80e`；
-- 不想用成品可自行编译，见「四、构建」。
+**➡️ [下载 Windows 版 exe（v0.1.0）](https://github.com/JohnCallen-ai/docformat-gui/releases/download/v0.1.0/Rust.v0.1.0.exe)**　6,176,768 字节，双击即用，无需 Python、无需安装运行库。
+
+- 全部版本与更新记录：[Releases](https://github.com/JohnCallen-ai/docformat-gui/releases)；
+- **打印预览**需本机装有 Word 或 WPS；文档解析与排版全在本机完成，不上传任何内容；
+- 完整性校验：`SHA256 = f5b901c5593e4a3cf6c05d54c2e7fa592ff1415d18eebb30e0f12952d289b80e`（与仓库源码构建产物逐字节一致）；
+- 想自己编译见「四、构建」。
 
 ---
 
